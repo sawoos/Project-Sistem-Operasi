@@ -1,0 +1,21 @@
+# Hasil jalan monitor (dibuat otomatis)
+sysmon_*.log
+baseline.sha256
+uji/
+
+# File mesin virtual (ukuran besar)
+*.vdi
+*.vmdk
+*.ova
+*.vbox-prev
+
+# Rahasia (jangan pernah di-commit)
+*.pem
+*.key
+id_rsa*
+.env
+
+# File editor dan sistem
+.vscode/
+*.swp
+.DS_Store
