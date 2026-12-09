@@ -6,14 +6,14 @@ Proyek kelompok mata kuliah **Sistem Operasi (TIK103)**, D4 Rekayasa Keamanan Si
 
 ## Anggota Kelompok
 
-Kelompok: **[isi nomor atau nama kelompok]**
+Kelompok: **Kelompok 4**
 
-| Nama | NIM | Peran |
-|---|---|---|
-| [isi] | [isi] | Ketua |
-| [isi] | [isi] | Pengembang inti |
-| [isi] | [isi] | Penguji (QA) |
-| [isi] | [isi] | Dokumentator |
+| Nama | Peran |
+|---|---|
+| Rakha | Ketua |
+| Ragil | Pengembang inti |
+| Farsha | Penguji (QA) |
+| Reza | Dokumentator |
 
 ## Latar Belakang Singkat
 
