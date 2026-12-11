@@ -11,7 +11,7 @@ Kelompok: **Kelompok 4**
 | Nama | Peran |
 |---|---|
 | Rakha Achmad Fadhilah | Ketua |
-| Ragil | Pengembang inti |
+| Ragil Bima Nurhidayat| Pengembang inti |
 | Farsha | Penguji (QA) |
 | Reza | Dokumentator |
 
