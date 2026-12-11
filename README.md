@@ -10,7 +10,7 @@ Kelompok: **Kelompok 4**
 
 | Nama | Peran |
 |---|---|
-| Rakha | Ketua |
+| Rakha Achmad Fadhilah | Ketua |
 | Ragil | Pengembang inti |
 | Farsha | Penguji (QA) |
 | Reza | Dokumentator |
